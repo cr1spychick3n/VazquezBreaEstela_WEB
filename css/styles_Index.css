@@ -1,0 +1,17 @@
+#centro_Pantalla {
+
+    background-image: url('../assets/imgs/GIF\ de\ GIFER.gif');
+    background-size: contain;
+
+    img {
+        height: 95%;
+        transition: height 0.3s ease, box-shadow 0.3s ease, transform 0.4s ease;
+    }
+
+    img:hover {
+        height: 96%;
+        transform:translateY(-3px);
+        box-shadow: rgba(240, 161, 247, 0.12) 0px 2px 4px 0px, rgba(255, 147, 250, 0.402) 0px 2px 16px 0px;
+        cursor: pointer;
+    }
+}

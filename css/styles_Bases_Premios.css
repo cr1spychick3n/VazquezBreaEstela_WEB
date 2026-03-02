@@ -1,0 +1,19 @@
+#centro_Pantalla {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: stretch;
+}
+
+#block {
+    width: 550px;
+    border-right: 50px solid #e3b3ca;
+}
+
+#text_Block {
+    width: 800px;
+    margin-left: 20px;
+    font-size: 18px;
+    text-align: inherit;
+    font-family: 'Actor';
+}

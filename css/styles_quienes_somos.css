@@ -1,0 +1,19 @@
+#text_Info {
+    width: 800px;
+    font-size: 30px;
+}
+
+#centro_Pantalla {
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+
+h2{
+    font-family: 'New Rocker';font-size: 26px;
+}
+
+p{
+    font-family: 'Actor';
+    text-align: justify;
+}
